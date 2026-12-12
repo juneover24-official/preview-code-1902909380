@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1055256626",
-  "updated_at": "2026-12-12T19:25:06+00:00",
+  "updated_at": "2026-12-12T19:27:10+00:00",
   "skins": [
     {
       "name": "番茄の宅家日记",
@@ -493,6 +493,13 @@
       "thumb": "番茄の花间蝴蝶闷闷音-去漂浮.bds_py_26_light_thumb.png",
       "full": "番茄の花间蝴蝶闷闷音-去漂浮.bds_py_26_light_thumb.png",
       "file_id": "d28cbb4f094ab72aee5814334f8c3755"
+    },
+    {
+      "name": "番茄の花间蝴蝶-脆",
+      "file": "番茄の花间蝴蝶脆脆音-iOS26融合.bdi",
+      "thumb": "番茄の花间蝴蝶脆脆音-iOS26融合.bdi_py_26_light_thumb.png",
+      "full": "番茄の花间蝴蝶脆脆音-iOS26融合.bdi_py_26_light_thumb.png",
+      "file_id": "fcea5440bfc6cd2366e82514ed9ad12e"
     }
   ]
 }
