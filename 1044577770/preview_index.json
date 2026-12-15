@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1044577770",
-  "updated_at": "2026-11-19T19:43:01+00:00",
+  "updated_at": "2026-12-15T09:15:33+00:00",
   "skins": [
     {
       "name": "饭饭の我の猫",
@@ -366,6 +366,12 @@
       "thumb": "番茄の小萝卜-融合.bdi_py_26_light_thumb.png",
       "full": "番茄の小萝卜-融合.bdi_py_26_light_thumb.png",
       "file_id": "1de527edc41c9083e9dec2e56bd631e6"
+    },
+    {
+      "name": "番茄の圣诞愿景",
+      "file": "番茄の圣诞愿景-ios27融合-去漂浮.bdi",
+      "thumb": "番茄の圣诞愿景-ios27融合-去漂浮.bdi_py_26_light_thumb.png",
+      "full": "番茄の圣诞愿景-ios27融合-去漂浮.bdi_py_26_light_thumb.png"
     }
   ]
 }
