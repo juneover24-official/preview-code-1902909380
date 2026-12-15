@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1044577770",
-  "updated_at": "2026-12-15T09:16:12+00:00",
+  "updated_at": "2026-12-15T09:16:19+00:00",
   "skins": [
     {
       "name": "饭饭の我の猫",
@@ -387,12 +387,6 @@
     },
     {
       "name": "番茄の圣诞愿景",
-      "file": "番茄の圣诞愿景-ios26融合-去漂浮.bdi",
-      "thumb": "番茄の圣诞愿景-ios26融合-去漂浮.bdi_py_26_light_thumb.png",
-      "full": "番茄の圣诞愿景-ios26融合-去漂浮.bdi_py_26_light_thumb.png"
-    },
-    {
-      "name": "番茄の圣诞愿景",
       "file": "番茄の圣诞愿景.bds",
       "thumb": "番茄の圣诞愿景.bds_py_26_light_thumb.png",
       "full": "番茄の圣诞愿景.bds_py_26_light_thumb.png"
@@ -408,6 +402,12 @@
       "file": "番茄の圣诞愿景-ios26融合.bdi",
       "thumb": "番茄の圣诞愿景-ios26融合.bdi_py_26_light_thumb.png",
       "full": "番茄の圣诞愿景-ios26融合.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "番茄の圣诞愿景",
+      "file": "番茄の圣诞愿景-ios26融合-去漂浮.bdi",
+      "thumb": "番茄の圣诞愿景-ios26融合-去漂浮.bdi_py_26_light_thumb.png",
+      "full": "番茄の圣诞愿景-ios26融合-去漂浮.bdi_py_26_light_thumb.png"
     }
   ]
 }
