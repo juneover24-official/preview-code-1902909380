@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1055256626",
-  "updated_at": "2026-12-15T09:52:44+00:00",
+  "updated_at": "2026-12-15T09:52:57+00:00",
   "skins": [
     {
       "name": "番茄の宅家日记",
@@ -583,6 +583,13 @@
       "thumb": "番茄の圣诞愿景.bdi_py_26_light_thumb.png",
       "full": "番茄の圣诞愿景.bdi_py_26_light_thumb.png",
       "file_id": "0405934cc98a26830b9ebcd0a6983333"
+    },
+    {
+      "name": "番茄の圣诞愿景",
+      "file": "番茄の圣诞愿景-无背景.bdi",
+      "thumb": "番茄の圣诞愿景-无背景.bdi_py_26_light_thumb.png",
+      "full": "番茄の圣诞愿景-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "256c2bda315f9c4e3b3fb80aba8886fd"
     }
   ]
 }
