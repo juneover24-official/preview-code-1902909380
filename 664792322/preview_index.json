@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "664792322",
-  "updated_at": "2026-12-17T18:39:00+00:00",
+  "updated_at": "2026-12-17T18:39:06+00:00",
   "skins": [
     {
       "name": "番茄の圣诞愿景",
@@ -374,6 +374,13 @@
       "thumb": "番茄の苹果园冬1-去漂浮.bdi_py_26_light_thumb.png",
       "full": "番茄の苹果园冬1-去漂浮.bdi_py_26_light_thumb.png",
       "file_id": "2c337bf7afcde803863d0ddb46950a5c"
+    },
+    {
+      "name": "番茄の苹果园冬「音效1」",
+      "file": "番茄の苹果园冬1-去漂浮.bds",
+      "thumb": "番茄の苹果园冬1-去漂浮.bds_py_26_light_thumb.png",
+      "full": "番茄の苹果园冬1-去漂浮.bds_py_26_light_thumb.png",
+      "file_id": "7971c4ea6852bbe099b754634ea77130"
     }
   ]
 }
