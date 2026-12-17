@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "664792322",
-  "updated_at": "2026-12-17T12:02:27+00:00",
+  "updated_at": "2026-12-17T12:23:10+00:00",
   "skins": [
     {
       "name": "番茄の圣诞愿景",
@@ -74,6 +74,12 @@
       "file": "番茄の烘焙日记2.bdi",
       "thumb": "番茄の烘焙日记2.bdi_py_26_light_thumb.png",
       "full": "番茄の烘焙日记2.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "番茄の烘焙日记「音效1」",
+      "file": "番茄の烘焙日记1-iOS26融合.bdi",
+      "thumb": "番茄の烘焙日记1-iOS26融合.bdi_py_26_light_thumb.png",
+      "full": "番茄の烘焙日记1-iOS26融合.bdi_py_26_light_thumb.png"
     }
   ]
 }
