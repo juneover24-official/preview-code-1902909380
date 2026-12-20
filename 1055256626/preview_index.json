@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1055256626",
-  "updated_at": "2026-12-20T17:24:21+00:00",
+  "updated_at": "2026-12-20T17:30:12+00:00",
   "skins": [
     {
       "name": "番茄の宅家日记",
@@ -772,6 +772,13 @@
       "thumb": "番茄の小小探险家单色光波无动效-iOS26融合.bdi_py_26_light_thumb.png",
       "full": "番茄の小小探险家单色光波无动效-iOS26融合.bdi_py_26_light_thumb.png",
       "file_id": "3676da642db17e25066710cb014eaee8"
+    },
+    {
+      "name": "番茄の小小探险员「多色光波」无动效",
+      "file": "番茄の小小探险家多色光波无动效-iOS26融合.bdi",
+      "thumb": "番茄の小小探险家多色光波无动效-iOS26融合.bdi_py_26_light_thumb.png",
+      "full": "番茄の小小探险家多色光波无动效-iOS26融合.bdi_py_26_light_thumb.png",
+      "file_id": "0c612106971541730c7e24295cb51d92"
     }
   ]
 }
