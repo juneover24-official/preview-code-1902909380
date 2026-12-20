@@ -1,7 +1,7 @@
 {
   "qq_number": "1902909380",
   "group_number": "1055256626",
-  "updated_at": "2026-12-20T17:32:07+00:00",
+  "updated_at": "2026-12-20T17:38:02+00:00",
   "skins": [
     {
       "name": "番茄の宅家日记",
@@ -781,18 +781,18 @@
       "file_id": "0c612106971541730c7e24295cb51d92"
     },
     {
-      "name": "番茄の小小探险员「多色光波」",
-      "file": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi",
-      "thumb": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi_py_26_light_thumb.png",
-      "full": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi_py_26_light_thumb.png",
-      "file_id": "e53bf0d641f13820b8537b09b414bd4e"
-    },
-    {
       "name": "番茄の小小探险员「单色光波」",
       "file": "番茄の小小探险家单色光波-去漂浮_无背景.bdi",
       "thumb": "番茄の小小探险家单色光波-去漂浮_无背景.bdi_py_26_light_thumb.png",
       "full": "番茄の小小探险家单色光波-去漂浮_无背景.bdi_py_26_light_thumb.png",
       "file_id": "6beaa4ee2d362c2cd3606148dc55f117"
+    },
+    {
+      "name": "番茄の小小探险员「多色光波」",
+      "file": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi",
+      "thumb": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi_py_26_light_thumb.png",
+      "full": "番茄の小小探险家多色光波-去漂浮-iOS26融合.bdi_py_26_light_thumb.png",
+      "file_id": "e53bf0d641f13820b8537b09b414bd4e"
     }
   ]
 }
